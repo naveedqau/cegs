@@ -41,13 +41,13 @@
     .hero-photo {
       animation: heroKenBurns 14s ease-in-out infinite alternate;
       will-change: transform;
-      filter: contrast(1.05) saturate(1.08) brightness(0.98);
+      filter: contrast(1.06) saturate(1.1) brightness(1.01);
+      image-rendering: -webkit-optimize-contrast;
     }
     .hero-vignette {
-      box-shadow: inset 0 0 110px rgba(10, 18, 36, 0.58);
+      box-shadow: inset 0 0 115px rgba(10, 18, 36, 0.58);
     }
     .modal-backdrop { backdrop-filter: blur(4px); }
-    /* Subtle scrollbar for tables/drawers */
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: #f4f6f9; }
     ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
@@ -62,7 +62,7 @@
     <p id="toast-message" class="text-sm font-medium"></p>
   </div>
 
-  <!-- Structured Utility Top Bar (Hacettepe-inspired) -->
+  <!-- Structured Utility Top Bar -->
   <div class="bg-qau-navy text-slate-200 text-xs border-b border-white/10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
       <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
@@ -92,11 +92,11 @@
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-qau-border shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20 gap-4">
-        <!-- Brand Identity -->
+        <!-- Brand Identity + Logo Image Controls -->
         <div class="flex items-center gap-2.5 shrink-0">
           <a href="#top" class="flex items-center gap-3 group">
             <div id="brand-logo-box" class="w-11 h-11 rounded-xl bg-qau-navy text-white flex items-center justify-center shadow-sm group-hover:bg-qau-blue transition-colors overflow-hidden border border-qau-border/60">
-              <img id="brand-logo-img" src="" alt="CEGS Logo" class="hidden w-full h-full object-contain bg-white p-1" />
+              <img id="brand-logo-img" src="logo.png" alt="CEGS Logo" class="hidden w-full h-full object-contain bg-white p-1" />
               <svg id="brand-logo-fallback" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5z"/>
                 <path stroke-linecap="round" stroke-linejoin="round" d="M6 10.5v5.5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/>
@@ -113,7 +113,7 @@
           <button
             type="button"
             onclick="openLogoModal()"
-            title="Customize CEGS Logo"
+            title="Set or update CEGS Logo image"
             class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-qau-border bg-qau-slate/70 hover:bg-qau-slate text-[11px] font-semibold text-qau-navy transition-colors cursor-pointer"
           >
             Logo
@@ -173,7 +173,7 @@
             onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/1b2a4a/e2e8f0?text=Quaid-i-Azam+University+%7C+CEGS+Campus';"
             class="hero-photo absolute inset-0 w-full h-full object-cover object-center"
           />
-          <div class="absolute inset-0 bg-gradient-to-r from-qau-navy/95 via-qau-navy/75 to-qau-navy/35"></div>
+          <div class="absolute inset-0 bg-gradient-to-r from-qau-navy/92 via-qau-navy/68 to-qau-navy/25"></div>
           <div class="hero-vignette absolute inset-0 pointer-events-none"></div>
           <div class="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
             <div class="max-w-2xl space-y-5">
@@ -210,7 +210,7 @@
             onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/0f2342/e2e8f0?text=Interdisciplinary+Research+%26+Policy';"
             class="hero-photo absolute inset-0 w-full h-full object-cover object-center"
           />
-          <div class="absolute inset-0 bg-gradient-to-r from-[#0f2342]/95 via-[#1b2a4a]/78 to-qau-blue/35"></div>
+          <div class="absolute inset-0 bg-gradient-to-r from-[#0f2342]/92 via-[#1b2a4a]/72 to-qau-blue/25"></div>
           <div class="hero-vignette absolute inset-0 pointer-events-none"></div>
           <div class="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
             <div class="max-w-2xl space-y-5">
@@ -241,13 +241,13 @@
         <!-- Slide 3 -->
         <div class="hero-slide absolute inset-0 opacity-0 pointer-events-none" data-slide="2">
           <img
-            src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1920&q=80"
+            src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=2400&q=90"
             alt="University library reading room and archival bookshelves"
             loading="lazy"
             onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/1b2a4a/e2e8f0?text=CEGS+Library+%26+Archives';"
             class="hero-photo absolute inset-0 w-full h-full object-cover object-center"
           />
-          <div class="absolute inset-0 bg-gradient-to-r from-qau-navy/95 via-qau-navy/80 to-slate-900/40"></div>
+          <div class="absolute inset-0 bg-gradient-to-r from-qau-navy/92 via-qau-navy/74 to-slate-900/30"></div>
           <div class="hero-vignette absolute inset-0 pointer-events-none"></div>
           <div class="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
             <div class="max-w-2xl space-y-5">
@@ -278,13 +278,13 @@
 
       <!-- Slide Controls -->
       <div class="absolute bottom-6 left-0 right-0 z-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-3">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <div class="flex items-center gap-2" id="hero-dots" role="tablist" aria-label="Slide selector">
             <button type="button" data-dot="0" aria-label="Slide 1" class="w-8 h-2.5 rounded-full bg-white transition-all cursor-pointer"></button>
             <button type="button" data-dot="1" aria-label="Slide 2" class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all cursor-pointer"></button>
             <button type="button" data-dot="2" aria-label="Slide 3" class="w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all cursor-pointer"></button>
           </div>
-          <div class="flex flex-wrap items-center gap-2">
+          <div class="flex items-center gap-2">
             <button id="prev-slide" type="button" aria-label="Previous slide" class="p-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white transition-colors cursor-pointer">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
             </button>
@@ -600,9 +600,8 @@
     </section>
   </main>
 
-  <!-- Structured Institutional Footer -->
+  <!-- Structured Institutional Footer with Campus Background Image & Logo -->
   <footer class="relative overflow-hidden bg-qau-navy text-slate-300 border-t border-white/10">
-    <!-- Subtle Campus Background Photograph Layer -->
     <div class="pointer-events-none absolute inset-0" aria-hidden="true">
       <img
         id="footer-bg-photo"
@@ -673,7 +672,6 @@
   </div>
 
   <script>
-    // Authentic CEGS Datasets
     const programsData = [
       {
         id: 'mphil',
@@ -723,274 +721,13 @@
     ];
 
     const facultyData = [
-      {
-        name: 'Dr. Aisha Anees Malik',
-        role: 'Associate Professor / Director',
-        qualification: 'PhD Cambridge University',
-        email: 'aamalik@qau.edu.pk',
-        focus: 'Gender theory, legal & institutional histories, feminist scholarship.',
-        photo: null,
-      },
-      {
-        name: 'Fatima Ihsan',
-        role: 'Assistant Professor',
-        qualification: 'MA UMass Amherst',
-        email: 'ihsan@qau.edu.pk',
-        focus: 'Political economy, development studies, and social movements.',
-        photo: null,
-      },
-      {
-        name: 'Dr. Saad Ali Khan',
-        role: 'Assistant Professor',
-        qualification: 'PhD NIPS QAU',
-        email: 'sakhan@qau.edu.pk',
-        focus: 'Population studies, public health, and quantitative gender analysis.',
-        photo: null,
-      },
-      {
-        name: 'Dr. Rabbia Aslam',
-        role: 'Assistant Professor',
-        qualification: 'PhD School of Sociology QAU',
-        email: 'rabbia@qau.edu.pk',
-        focus: 'Sociology of family, labour, and qualitative ethnography.',
-        photo: null,
-      },
-      {
-        name: 'Dr. Amna Hafeez Mobben',
-        role: 'Assistant Professor',
-        qualification: 'MA Gender & Media Sussex',
-        email: 'ahmobeen@qau.edu.pk',
-        focus: 'Gender and media, cultural representation, and digital publics.',
-        photo: null,
-      },
-      {
-        name: 'Dr. Alia Amir Ali',
-        role: 'Assistant Professor',
-        qualification: 'PhD LSE',
-        email: 'alia.amirali@qau.edu.pk',
-        focus: 'Postcolonial politics, state formations, and feminist activism.',
-        photo: null,
-      },
+      { name: 'Dr. Aisha Anees Malik', role: 'Associate Professor / Director', qualification: 'PhD Cambridge University', email: 'aamalik@qau.edu.pk', focus: 'Gender theory, legal & institutional histories, feminist scholarship.', photo: null },
+      { name: 'Fatima Ihsan', role: 'Assistant Professor', qualification: 'MA UMass Amherst', email: 'ihsan@qau.edu.pk', focus: 'Political economy, development studies, and social movements.', photo: null },
+      { name: 'Dr. Saad Ali Khan', role: 'Assistant Professor', qualification: 'PhD NIPS QAU', email: 'sakhan@qau.edu.pk', focus: 'Population studies, public health, and quantitative gender analysis.', photo: null },
+      { name: 'Dr. Rabbia Aslam', role: 'Assistant Professor', qualification: 'PhD School of Sociology QAU', email: 'rabbia@qau.edu.pk', focus: 'Sociology of family, labour, and qualitative ethnography.', photo: null },
+      { name: 'Dr. Amna Hafeez Mobben', role: 'Assistant Professor', qualification: 'MA Gender & Media Sussex', email: 'ahmobeen@qau.edu.pk', focus: 'Gender and media, cultural representation, and digital publics.', photo: null },
+      { name: 'Dr. Alia Amir Ali', role: 'Assistant Professor', qualification: 'PhD LSE', email: 'alia.amirali@qau.edu.pk', focus: 'Postcolonial politics, state formations, and feminist activism.', photo: null },
     ];
-
-    const FACULTY_PHOTO_STORAGE_KEY = 'cegs_faculty_photos_v1';
-    const LOGO_STORAGE_KEY = 'cegs_logo_image_v1';
-    const MAX_PHOTO_BYTES = 1.5 * 1024 * 1024;
-
-    function loadSavedLogo() {
-      try {
-        const raw = localStorage.getItem(LOGO_STORAGE_KEY);
-        return typeof raw === 'string' && raw.trim() ? raw.trim() : '';
-      } catch (e) {
-        return '';
-      }
-    }
-
-    function applySavedLogo(src = loadSavedLogo()) {
-      const clean = (src || '').trim();
-      const targets = [
-        { img: document.getElementById('brand-logo-img'), fallback: document.getElementById('brand-logo-fallback') },
-        { img: document.getElementById('footer-logo-img'), fallback: document.getElementById('footer-logo-fallback') },
-      ];
-
-      targets.forEach(({ img, fallback }) => {
-        if (!img || !fallback) return;
-        if (!clean) {
-          img.removeAttribute('src');
-          img.classList.add('hidden');
-          fallback.classList.remove('hidden');
-          return;
-        }
-        img.onerror = () => {
-          img.classList.add('hidden');
-          fallback.classList.remove('hidden');
-        };
-        img.onload = () => {
-          img.classList.remove('hidden');
-          fallback.classList.add('hidden');
-        };
-        img.src = clean;
-      });
-    }
-
-    function openLogoModal() {
-      const current = loadSavedLogo();
-      const escaped = current.replace(/"/g, '&quot;');
-      openModal('CEGS Logo Image Settings', `
-        <div class="flex items-center gap-4 p-3.5 rounded-xl bg-qau-slate border border-qau-border">
-          <div class="w-16 h-16 rounded-2xl bg-qau-navy text-white flex items-center justify-center overflow-hidden border border-qau-border shrink-0">
-            <img id="logo-preview-img" src="${escaped}" alt="Logo preview" class="${current ? '' : 'hidden'} w-full h-full object-contain bg-white p-1.5" onerror="this.classList.add('hidden'); document.getElementById('logo-preview-fallback').classList.remove('hidden');" />
-            <svg id="logo-preview-fallback" class="${current ? 'hidden' : ''} w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5z"/>
-              <path stroke-linecap="round" stroke-linejoin="round" d="M6 10.5v5.5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/>
-            </svg>
-          </div>
-          <div class="text-xs text-gray-600 space-y-0.5">
-            <p class="font-semibold text-qau-navy">Institutional Emblem</p>
-            <p>Upload a PNG/SVG/JPG file (max 1.5 MB) or paste an image URL.</p>
-          </div>
-        </div>
-
-        <div class="space-y-1.5">
-          <label for="logo-file-input" class="block text-xs font-semibold uppercase tracking-wider text-gray-700">Upload Logo File</label>
-          <input id="logo-file-input" type="file" accept="image/*" class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-qau-navy file:text-white hover:file:bg-qau-blue cursor-pointer" />
-        </div>
-
-        <div class="space-y-1.5">
-          <label for="logo-url-input" class="block text-xs font-semibold uppercase tracking-wider text-gray-700">Logo Image URL or Path</label>
-          <input id="logo-url-input" type="text" value="${escaped}" placeholder="logo.png or https://..." class="w-full px-3.5 py-2.5 rounded-xl border border-qau-border text-sm focus:outline-none focus:ring-2 focus:ring-qau-teal" />
-        </div>
-
-        <p id="logo-modal-error" class="text-xs font-medium text-qau-crimson hidden"></p>
-
-        <div class="pt-2 flex flex-wrap items-center justify-between gap-2">
-          <button type="button" onclick="resetLogoImage()" class="px-4 py-2 rounded-xl border border-qau-border text-xs font-semibold hover:bg-qau-slate cursor-pointer">
-            Use Default Emblem
-          </button>
-          <div class="flex items-center gap-2">
-            <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl border border-qau-border text-xs font-semibold hover:bg-qau-slate cursor-pointer">Cancel</button>
-            <button type="button" onclick="saveLogoImage()" class="px-4 py-2 rounded-xl bg-qau-navy hover:bg-qau-blue text-white text-xs font-semibold cursor-pointer">Save Logo</button>
-          </div>
-        </div>
-      `);
-
-      const fileInput = document.getElementById('logo-file-input');
-      const urlInput = document.getElementById('logo-url-input');
-      const previewImg = document.getElementById('logo-preview-img');
-      const previewFallback = document.getElementById('logo-preview-fallback');
-      const errorEl = document.getElementById('logo-modal-error');
-
-      const syncPreview = (val) => {
-        const clean = (val || '').trim();
-        if (!clean) {
-          previewImg.removeAttribute('src');
-          previewImg.classList.add('hidden');
-          previewFallback.classList.remove('hidden');
-          return;
-        }
-        previewImg.onload = () => {
-          previewImg.classList.remove('hidden');
-          previewFallback.classList.add('hidden');
-        };
-        previewImg.src = clean;
-      };
-
-      fileInput.addEventListener('change', () => {
-        const file = fileInput.files && fileInput.files[0];
-        if (!file) return;
-        if (!file.type.startsWith('image/')) {
-          errorEl.textContent = 'Please select a valid image file.';
-          errorEl.classList.remove('hidden');
-          return;
-        }
-        if (file.size > MAX_PHOTO_BYTES) {
-          errorEl.textContent = 'Image must be 1.5 MB or smaller.';
-          errorEl.classList.remove('hidden');
-          return;
-        }
-        errorEl.classList.add('hidden');
-        const reader = new FileReader();
-        reader.onload = () => {
-          const dataUrl = String(reader.result || '');
-          urlInput.value = dataUrl;
-          syncPreview(dataUrl);
-        };
-        reader.readAsDataURL(file);
-      });
-
-      urlInput.addEventListener('input', () => {
-        errorEl.classList.add('hidden');
-        syncPreview(urlInput.value);
-      });
-    }
-
-    function saveLogoImage() {
-      const urlInput = document.getElementById('logo-url-input');
-      const errorEl = document.getElementById('logo-modal-error');
-      const value = urlInput ? urlInput.value.trim() : '';
-      if (!value) {
-        errorEl.textContent = 'Enter a logo URL/path, upload a file, or click Use Default Emblem.';
-        errorEl.classList.remove('hidden');
-        return;
-      }
-      try {
-        localStorage.setItem(LOGO_STORAGE_KEY, value);
-      } catch (e) {
-        showToast('Logo applied for this session (storage limit reached).');
-      }
-      applySavedLogo(value);
-      closeModal();
-      showToast('Updated CEGS logo image.');
-    }
-
-    function resetLogoImage() {
-      try {
-        localStorage.removeItem(LOGO_STORAGE_KEY);
-      } catch (e) {
-        // Ignore storage errors
-      }
-      applySavedLogo('');
-      closeModal();
-      showToast('Reset logo to default emblem.');
-    }
-
-    function loadSavedFacultyPhotos() {
-      try {
-        const raw = localStorage.getItem(FACULTY_PHOTO_STORAGE_KEY);
-        if (!raw) return {};
-        const parsed = JSON.parse(raw);
-        return parsed && typeof parsed === 'object' ? parsed : {};
-      } catch (e) {
-        return {};
-      }
-    }
-
-    function saveFacultyPhotosToStorage() {
-      try {
-        const map = {};
-        facultyData.forEach((f) => {
-          if (f.photo) map[f.email] = f.photo;
-        });
-        localStorage.setItem(FACULTY_PHOTO_STORAGE_KEY, JSON.stringify(map));
-      } catch (e) {
-        showToast('Photo applied for this session (storage limit reached).');
-      }
-    }
-
-    function applySavedFacultyPhotos() {
-      const saved = loadSavedFacultyPhotos();
-      facultyData.forEach((f) => {
-        if (typeof saved[f.email] === 'string' && saved[f.email].trim()) {
-          f.photo = saved[f.email].trim();
-        }
-      });
-    }
-
-    function getFacultyInitials(name) {
-      return name.replace(/^Dr\.\s*/, '').split(' ').map((n) => n[0]).slice(0, 2).join('');
-    }
-
-    function renderFacultyAvatar(member, sizeClass = 'w-14 h-14 text-base') {
-      const initials = getFacultyInitials(member.name);
-      const safePhoto = (member.photo || '').replace(/"/g, '&quot;');
-      if (!safePhoto) {
-        return `
-          <div class="${sizeClass} rounded-2xl bg-qau-navy text-white font-serif font-bold flex items-center justify-center shrink-0 border border-qau-border shadow-sm">
-            ${initials}
-          </div>
-        `;
-      }
-      return `
-        <div class="${sizeClass} rounded-2xl overflow-hidden bg-qau-slate border border-qau-border shrink-0 relative shadow-sm">
-          <img
-            src="${safePhoto}"
-            alt="Portrait of ${member.name}"
-            class="w-full h-full object-cover object-top"
-            onerror="this.parentElement.outerHTML='<div class=\\'${sizeClass} rounded-2xl bg-qau-navy text-white font-serif font-bold flex items-center justify-center shrink-0 border border-qau-border shadow-sm\\'>${initials}</div>';"
-          />
-        </div>
-      `;
-    }
 
     const libraryData = [
       { callNo: 'CEGS-305.4-GSP', title: 'Gender Studies in Pakistan View from Field', status: 'Available' },
@@ -1001,13 +738,15 @@
       { callNo: 'CEGS-363.7-GCC', title: 'Gender Dimensions of Climate Change', status: 'Available' },
     ];
 
-    // State
+    const FACULTY_PHOTO_STORAGE_KEY = 'cegs_faculty_photos_v1';
+    const LOGO_STORAGE_KEY = 'cegs_logo_image_v1';
+    const MAX_PHOTO_BYTES = 1.5 * 1024 * 1024;
+
     let currentProgFilter = 'All';
     let currentLibFilter = 'All';
     let facultyQuery = '';
     let libraryQuery = '';
 
-    // Toast & Clipboard helpers
     function showToast(msg) {
       const toast = document.getElementById('toast');
       document.getElementById('toast-message').textContent = msg;
@@ -1072,35 +811,121 @@
       });
     });
 
-    // Hero Carousel + Editorial Presets & Fit Toggle
-    const heroSection = document.getElementById('hero-section');
-    const slides = Array.from(document.querySelectorAll('.hero-slide'));
-    const dots = Array.from(document.querySelectorAll('#hero-dots button'));
-    let activeSlide = 0;
-    let heroFitContain = false;
+    // Logo image helpers
+    function loadSavedLogo() {
+      try {
+        const raw = localStorage.getItem(LOGO_STORAGE_KEY);
+        return typeof raw === 'string' && raw.trim() ? raw.trim() : '';
+      } catch (e) {
+        return '';
+      }
+    }
 
-    function goToSlide(index) {
-      activeSlide = (index + slides.length) % slides.length;
-      slides.forEach((slide, i) => {
-        const isCurrent = i === activeSlide;
-        slide.classList.toggle('opacity-100', isCurrent);
-        slide.classList.toggle('z-10', isCurrent);
-        slide.classList.toggle('opacity-0', !isCurrent);
-        slide.classList.toggle('pointer-events-none', !isCurrent);
-      });
-      dots.forEach((dot, i) => {
-        const isCurrent = i === activeSlide;
-        dot.classList.toggle('w-8', isCurrent);
-        dot.classList.toggle('bg-white', isCurrent);
-        dot.classList.toggle('w-2.5', !isCurrent);
-        dot.classList.toggle('bg-white/40', !isCurrent);
+    function applySavedLogo(src = loadSavedLogo()) {
+      const clean = (src || '').trim();
+      const targets = [
+        { img: document.getElementById('brand-logo-img'), fallback: document.getElementById('brand-logo-fallback') },
+        { img: document.getElementById('footer-logo-img'), fallback: document.getElementById('footer-logo-fallback') },
+      ];
+      targets.forEach(({ img, fallback }) => {
+        if (!img || !fallback) return;
+        if (!clean) {
+          img.removeAttribute('src');
+          img.classList.add('hidden');
+          fallback.classList.remove('hidden');
+          return;
+        }
+        img.onerror = () => { img.classList.add('hidden'); fallback.classList.remove('hidden'); };
+        img.onload = () => { img.classList.remove('hidden'); fallback.classList.add('hidden'); };
+        img.src = clean;
       });
     }
 
-    document.getElementById('prev-slide').addEventListener('click', () => goToSlide(activeSlide - 1));
-    document.getElementById('next-slide').addEventListener('click', () => goToSlide(activeSlide + 1));
-    dots.forEach((dot) => dot.addEventListener('click', () => goToSlide(Number(dot.dataset.dot))));
-    setInterval(() => goToSlide(activeSlide + 1), 6500);
+    function openLogoModal() {
+      const current = loadSavedLogo();
+      const escaped = current.replace(/"/g, '&quot;');
+      openModal('CEGS Logo Image Settings', `
+        <div class="flex items-center gap-4 p-3.5 rounded-xl bg-qau-slate border border-qau-border">
+          <div class="w-16 h-16 rounded-2xl bg-qau-navy text-white flex items-center justify-center overflow-hidden border border-qau-border shrink-0">
+            <img id="logo-preview-img" src="${escaped}" alt="Logo preview" class="${current ? '' : 'hidden'} w-full h-full object-contain bg-white p-1.5" onerror="this.classList.add('hidden'); document.getElementById('logo-preview-fallback').classList.remove('hidden');" />
+            <svg id="logo-preview-fallback" class="${current ? 'hidden' : ''} w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 10.5v5.5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/>
+            </svg>
+          </div>
+          <div class="text-xs text-gray-600 space-y-0.5">
+            <p class="font-semibold text-qau-navy">Institutional Emblem</p>
+            <p>Upload a PNG/SVG/JPG file (max 1.5 MB) or enter a path/URL (e.g. logo.png).</p>
+          </div>
+        </div>
+        <div class="space-y-1.5">
+          <label for="logo-file-input" class="block text-xs font-semibold uppercase tracking-wider text-gray-700">Upload Logo File</label>
+          <input id="logo-file-input" type="file" accept="image/*" class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-qau-navy file:text-white hover:file:bg-qau-blue cursor-pointer" />
+        </div>
+        <div class="space-y-1.5">
+          <label for="logo-url-input" class="block text-xs font-semibold uppercase tracking-wider text-gray-700">Logo Image URL or Path</label>
+          <input id="logo-url-input" type="text" value="${escaped}" placeholder="logo.png or https://..." class="w-full px-3.5 py-2.5 rounded-xl border border-qau-border text-sm focus:outline-none focus:ring-2 focus:ring-qau-teal" />
+        </div>
+        <p id="logo-modal-error" class="text-xs font-medium text-qau-crimson hidden"></p>
+        <div class="pt-2 flex flex-wrap items-center justify-between gap-2">
+          <button type="button" onclick="resetLogoImage()" class="px-4 py-2 rounded-xl border border-qau-border text-xs font-semibold hover:bg-qau-slate cursor-pointer">Use Default Emblem</button>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl border border-qau-border text-xs font-semibold hover:bg-qau-slate cursor-pointer">Cancel</button>
+            <button type="button" onclick="saveLogoImage()" class="px-4 py-2 rounded-xl bg-qau-navy hover:bg-qau-blue text-white text-xs font-semibold cursor-pointer">Save Logo</button>
+          </div>
+        </div>
+      `);
+
+      const fileInput = document.getElementById('logo-file-input');
+      const urlInput = document.getElementById('logo-url-input');
+      const previewImg = document.getElementById('logo-preview-img');
+      const previewFallback = document.getElementById('logo-preview-fallback');
+      const errorEl = document.getElementById('logo-modal-error');
+
+      const syncPreview = (val) => {
+        const clean = (val || '').trim();
+        if (!clean) {
+          previewImg.removeAttribute('src');
+          previewImg.classList.add('hidden');
+          previewFallback.classList.remove('hidden');
+          return;
+        }
+        previewImg.onload = () => { previewImg.classList.remove('hidden'); previewFallback.classList.add('hidden'); };
+        previewImg.src = clean;
+      };
+
+      fileInput.addEventListener('change', () => {
+        const file = fileInput.files && fileInput.files[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) { errorEl.textContent = 'Please select a valid image file.'; errorEl.classList.remove('hidden'); return; }
+        if (file.size > MAX_PHOTO_BYTES) { errorEl.textContent = 'Image must be 1.5 MB or smaller.'; errorEl.classList.remove('hidden'); return; }
+        errorEl.classList.add('hidden');
+        const reader = new FileReader();
+        reader.onload = () => { const dataUrl = String(reader.result || ''); urlInput.value = dataUrl; syncPreview(dataUrl); };
+        reader.readAsDataURL(file);
+      });
+
+      urlInput.addEventListener('input', () => { errorEl.classList.add('hidden'); syncPreview(urlInput.value); });
+    }
+
+    function saveLogoImage() {
+      const urlInput = document.getElementById('logo-url-input');
+      const errorEl = document.getElementById('logo-modal-error');
+      const value = urlInput ? urlInput.value.trim() : '';
+      if (!value) { errorEl.textContent = 'Enter a logo URL/path, upload a file, or click Use Default Emblem.'; errorEl.classList.remove('hidden'); return; }
+      try { localStorage.setItem(LOGO_STORAGE_KEY, value); } catch (e) { showToast('Logo applied for this session.'); }
+      applySavedLogo(value);
+      closeModal();
+      showToast('Updated CEGS logo image.');
+    }
+
+    function resetLogoImage() {
+      try { localStorage.removeItem(LOGO_STORAGE_KEY); } catch (e) {}
+      applySavedLogo('');
+      closeModal();
+      showToast('Reset logo to default emblem.');
+    }
+
     // Hero Carousel
     const slides = Array.from(document.querySelectorAll('.hero-slide'));
     const dots = Array.from(document.querySelectorAll('#hero-dots button'));
@@ -1143,70 +968,111 @@
             const p = Math.min((now - start) / duration, 1);
             el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
             if (p < 1) requestAnimationFrame(tick);
-    document.getElementById('faculty-search').addEventListener('input', (e) => {
-      facultyQuery = e.target.value;
-      renderFaculty();
-    });
-
-    // Library Rendering & Filters
-    function renderLibrary() {
-      const tbody = document.getElementById('library-tbody');
-      if (!tbody) return;
-      const q = libraryQuery.trim().toLowerCase();
-      const filtered = libraryData.filter((item) => {
-        const matchesStatus = currentLibFilter === 'All' || item.status === currentLibFilter;
-        const matchesQuery = item.title.toLowerCase().includes(q) || item.callNo.toLowerCase().includes(q);
-        return matchesStatus && matchesQuery;
-      });
-
-      if (!filtered.length) {
-        tbody.innerHTML = `<tr><td colspan="4" class="py-8 px-5 text-center text-gray-500">No catalogue holdings match your filter.</td></tr>`;
-        return;
+          }
+          requestAnimationFrame(tick);
+        });
       }
+    }, { threshold: 0.25 });
+    statsObserver.observe(document.getElementById('stats-strip'));
 
-      tbody.innerHTML = filtered.map((item) => {
-        const pill = item.status === 'Available'
+    // Programs Rendering & Filter
+    function renderPrograms() {
+      const grid = document.getElementById('programs-grid');
+      const filtered = programsData.filter((p) => currentProgFilter === 'All' || p.status === currentProgFilter);
+      grid.innerHTML = filtered.map((p) => {
+        const badgeClass = p.status === 'Open'
           ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
           : 'bg-red-50 text-qau-crimson border-red-200';
         return `
-          <tr class="hover:bg-qau-slate/60 transition-colors">
-            <td class="py-3.5 px-5 font-mono text-xs text-gray-600 tabular-nums whitespace-nowrap">${item.callNo}</td>
-            <td class="py-3.5 px-5 font-medium text-qau-navy">${item.title}</td>
-            <td class="py-3.5 px-5 whitespace-nowrap">
-              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full border ${pill}">${item.status}</span>
-            </td>
-            <td class="py-3.5 px-5 text-right whitespace-nowrap">
-              <button type="button" onclick="copyText('${item.callNo} — ${item.title}', 'Call number copied')" class="text-xs font-semibold text-qau-blue hover:underline cursor-pointer">
-                Cite / Copy
-              </button>
-            </td>
-          </tr>
+          <article class="bg-white rounded-2xl border border-qau-border p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-semibold text-qau-teal">${p.duration}</span>
+                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full border ${badgeClass}">${p.status}</span>
+              </div>
+              <h3 class="font-serif text-lg font-bold text-qau-navy">${p.title}</h3>
+              <p class="text-xs font-medium text-gray-500 mt-1">${p.structure}</p>
+              <p class="text-sm text-gray-600 mt-3 leading-relaxed">${p.summary}</p>
+            </div>
+            <button type="button" onclick="openProgramModal('${p.id}')" class="mt-5 w-full py-2.5 px-4 rounded-xl border border-qau-navy text-qau-navy hover:bg-qau-navy hover:text-white text-xs font-semibold transition-colors cursor-pointer">
+              View Program Details
+            </button>
+          </article>
         `;
       }).join('');
     }
 
-    const librarySearchInput = document.getElementById('library-search');
-    if (librarySearchInput) {
-      librarySearchInput.addEventListener('input', (e) => {
-        libraryQuery = e.target.value;
-        renderLibrary();
+    function filterPrograms(status) {
+      currentProgFilter = status;
+      document.querySelectorAll('.prog-tab').forEach((btn) => {
+        const active = btn.dataset.progFilter === status;
+        btn.classList.toggle('bg-qau-navy', active);
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('text-gray-700', !active);
+      });
+      renderPrograms();
+    }
+
+    document.querySelectorAll('.prog-tab').forEach((btn) => {
+      btn.addEventListener('click', () => filterPrograms(btn.dataset.progFilter));
+    });
+
+    function openProgramModal(id) {
+      const p = programsData.find((item) => item.id === id);
+      if (!p) return;
+      openModal(p.title, `
+        <div class="flex items-center gap-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold ${p.status === 'Open' ? 'bg-emerald-50 text-emerald-700' : 'bg-red-50 text-qau-crimson'}">${p.status}</span>
+          <span class="text-xs text-gray-500">${p.duration}</span>
+        </div>
+        <p><strong>Structure:</strong> ${p.structure}</p>
+        <p>${p.summary}</p>
+        <p class="p-3 rounded-xl bg-qau-slate border border-qau-border text-xs"><strong>Eligibility &amp; Notes:</strong> ${p.eligibility}</p>
+      `);
+    }
+
+    // Faculty Photos & Rendering
+    function loadSavedFacultyPhotos() {
+      try {
+        const raw = localStorage.getItem(FACULTY_PHOTO_STORAGE_KEY);
+        if (!raw) return {};
+        const parsed = JSON.parse(raw);
+        return parsed && typeof parsed === 'object' ? parsed : {};
+      } catch (e) { return {}; }
+    }
+
+    function saveFacultyPhotosToStorage() {
+      try {
+        const map = {};
+        facultyData.forEach((f) => { if (f.photo) map[f.email] = f.photo; });
+        localStorage.setItem(FACULTY_PHOTO_STORAGE_KEY, JSON.stringify(map));
+      } catch (e) { showToast('Photo applied for this session.'); }
+    }
+
+    function applySavedFacultyPhotos() {
+      const saved = loadSavedFacultyPhotos();
+      facultyData.forEach((f) => {
+        if (typeof saved[f.email] === 'string' && saved[f.email].trim()) f.photo = saved[f.email].trim();
       });
     }
 
-    document.querySelectorAll('.lib-tab').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        currentLibFilter = btn.dataset.libFilter;
-        document.querySelectorAll('.lib-tab').forEach((b) => {
-          const active = b.dataset.libFilter === currentLibFilter;
-          b.classList.toggle('bg-qau-navy', active);
-          b.classList.toggle('text-white', active);
-          b.classList.toggle('text-gray-700', !active);
-        });
-        renderLibrary();
-      });
-    });
+    function getFacultyInitials(name) {
+      return name.replace(/^Dr\.\s*/, '').split(' ').map((n) => n[0]).slice(0, 2).join('');
+    }
 
-    // Faculty Photo Settings & Persistence
+    function renderFacultyAvatar(member, sizeClass = 'w-14 h-14 text-base') {
+      const initials = getFacultyInitials(member.name);
+      const safePhoto = (member.photo || '').replace(/"/g, '&quot;');
+      if (!safePhoto) {
+        return `<div class="${sizeClass} rounded-2xl bg-qau-navy text-white font-serif font-bold flex items-center justify-center shrink-0 border border-qau-border shadow-sm">${initials}</div>`;
+      }
+      return `
+        <div class="${sizeClass} rounded-2xl overflow-hidden bg-qau-slate border border-qau-border shrink-0 relative shadow-sm">
+          <img src="${safePhoto}" alt="Portrait of ${member.name}" class="w-full h-full object-cover object-top" onerror="this.parentElement.outerHTML='<div class=\\'${sizeClass} rounded-2xl bg-qau-navy text-white font-serif font-bold flex items-center justify-center shrink-0 border border-qau-border shadow-sm\\'>${initials}</div>';" />
+        </div>
+      `;
+    }
+
     function updateFacultyPhotoCounter() {
       const el = document.getElementById('faculty-photo-count');
       if (!el) return;
@@ -1220,7 +1086,6 @@
       const filtered = facultyData.filter((f) =>
         [f.name, f.role, f.qualification, f.email, f.focus].some((v) => v.toLowerCase().includes(q))
       );
-
       updateFacultyPhotoCounter();
 
       if (!filtered.length) {
@@ -1281,32 +1146,24 @@
       const escapedUrl = (f.photo || '').replace(/"/g, '&quot;');
       openModal(`Photo Settings — ${f.name}`, `
         <div class="flex items-center gap-4 p-3 rounded-xl bg-qau-slate border border-qau-border">
-          <div id="photo-preview-container">
-            ${renderFacultyAvatar(f, 'w-16 h-16 text-lg')}
-          </div>
+          <div id="photo-preview-container">${renderFacultyAvatar(f, 'w-16 h-16 text-lg')}</div>
           <div class="text-xs text-gray-600 space-y-0.5">
             <p class="font-semibold text-qau-navy">${f.name}</p>
             <p>${f.role}</p>
             <p class="text-gray-500">Upload a file (max 1.5 MB) or paste an image URL.</p>
           </div>
         </div>
-
         <div class="space-y-1.5">
           <label for="faculty-photo-file" class="block text-xs font-semibold uppercase tracking-wider text-gray-700">Upload Image File</label>
           <input id="faculty-photo-file" type="file" accept="image/*" class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-qau-navy file:text-white hover:file:bg-qau-blue cursor-pointer" />
         </div>
-
         <div class="space-y-1.5">
           <label for="faculty-photo-url" class="block text-xs font-semibold uppercase tracking-wider text-gray-700">Image URL</label>
           <input id="faculty-photo-url" type="url" value="${escapedUrl}" placeholder="https://example.edu.pk/portrait.jpg" class="w-full px-3.5 py-2.5 rounded-xl border border-qau-border text-sm focus:outline-none focus:ring-2 focus:ring-qau-teal" />
         </div>
-
         <p id="photo-modal-error" class="text-xs font-medium text-qau-crimson hidden"></p>
-
         <div class="pt-2 flex flex-wrap items-center justify-between gap-2">
-          <button type="button" onclick="removeFacultyPhoto(${index})" class="px-4 py-2 rounded-xl border border-red-200 bg-red-50 text-qau-crimson hover:bg-red-100 text-xs font-semibold cursor-pointer">
-            Remove Photo
-          </button>
+          <button type="button" onclick="removeFacultyPhoto(${index})" class="px-4 py-2 rounded-xl border border-red-200 bg-red-50 text-qau-crimson hover:bg-red-100 text-xs font-semibold cursor-pointer">Remove Photo</button>
           <div class="flex items-center gap-2">
             <button type="button" onclick="closeModal()" class="px-4 py-2 rounded-xl border border-qau-border text-xs font-semibold hover:bg-qau-slate cursor-pointer">Cancel</button>
             <button type="button" onclick="saveFacultyPhoto(${index})" class="px-4 py-2 rounded-xl bg-qau-navy hover:bg-qau-blue text-white text-xs font-semibold cursor-pointer">Save Photo</button>
@@ -1322,23 +1179,11 @@
       fileInput.addEventListener('change', () => {
         const file = fileInput.files && fileInput.files[0];
         if (!file) return;
-        if (!file.type.startsWith('image/')) {
-          errorEl.textContent = 'Please select a valid image file.';
-          errorEl.classList.remove('hidden');
-          return;
-        }
-        if (file.size > MAX_PHOTO_BYTES) {
-          errorEl.textContent = 'Image must be 1.5 MB or smaller.';
-          errorEl.classList.remove('hidden');
-          return;
-        }
+        if (!file.type.startsWith('image/')) { errorEl.textContent = 'Please select a valid image file.'; errorEl.classList.remove('hidden'); return; }
+        if (file.size > MAX_PHOTO_BYTES) { errorEl.textContent = 'Image must be 1.5 MB or smaller.'; errorEl.classList.remove('hidden'); return; }
         errorEl.classList.add('hidden');
         const reader = new FileReader();
-        reader.onload = () => {
-          const dataUrl = String(reader.result || '');
-          urlInput.value = dataUrl;
-          previewContainer.innerHTML = renderFacultyAvatar({ ...f, photo: dataUrl }, 'w-16 h-16 text-lg');
-        };
+        reader.onload = () => { const dataUrl = String(reader.result || ''); urlInput.value = dataUrl; previewContainer.innerHTML = renderFacultyAvatar({ ...f, photo: dataUrl }, 'w-16 h-16 text-lg'); };
         reader.readAsDataURL(file);
       });
 
@@ -1354,11 +1199,7 @@
       const urlInput = document.getElementById('faculty-photo-url');
       const errorEl = document.getElementById('photo-modal-error');
       const value = urlInput ? urlInput.value.trim() : '';
-      if (!value) {
-        errorEl.textContent = 'Enter an image URL, upload a file, or click Remove Photo.';
-        errorEl.classList.remove('hidden');
-        return;
-      }
+      if (!value) { errorEl.textContent = 'Enter an image URL, upload a file, or click Remove Photo.'; errorEl.classList.remove('hidden'); return; }
       f.photo = value;
       saveFacultyPhotosToStorage();
       renderFaculty();
@@ -1378,14 +1219,84 @@
 
     function resetAllFacultyPhotos() {
       facultyData.forEach((f) => { f.photo = null; });
-      try {
-        localStorage.removeItem(FACULTY_PHOTO_STORAGE_KEY);
-      } catch (e) {
-        // Ignore storage errors
-      }
+      try { localStorage.removeItem(FACULTY_PHOTO_STORAGE_KEY); } catch (e) {}
       renderFaculty();
       showToast('Reset all faculty photos.');
     }
+
+    document.getElementById('faculty-search').addEventListener('input', (e) => {
+      facultyQuery = e.target.value;
+      renderFaculty();
+    });
+
+    // Library Rendering & Filters
+    function renderLibrary() {
+      const tbody = document.getElementById('library-tbody');
+      const q = libraryQuery.trim().toLowerCase();
+      const filtered = libraryData.filter((item) => {
+        const matchesStatus = currentLibFilter === 'All' || item.status === currentLibFilter;
+        const matchesQuery = item.title.toLowerCase().includes(q) || item.callNo.toLowerCase().includes(q);
+        return matchesStatus && matchesQuery;
+      });
+
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="4" class="py-8 px-5 text-center text-gray-500">No catalogue holdings match your filter.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map((item) => {
+        const pill = item.status === 'Available'
+          ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+          : 'bg-red-50 text-qau-crimson border-red-200';
+        return `
+          <tr class="hover:bg-qau-slate/60 transition-colors">
+            <td class="py-3.5 px-5 font-mono text-xs text-gray-600 tabular-nums whitespace-nowrap">${item.callNo}</td>
+            <td class="py-3.5 px-5 font-medium text-qau-navy">${item.title}</td>
+            <td class="py-3.5 px-5 whitespace-nowrap"><span class="text-xs font-semibold px-2.5 py-0.5 rounded-full border ${pill}">${item.status}</span></td>
+            <td class="py-3.5 px-5 text-right whitespace-nowrap">
+              <button type="button" onclick="copyText('${item.callNo} — ${item.title}', 'Call number copied')" class="text-xs font-semibold text-qau-blue hover:underline cursor-pointer">Cite / Copy</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('library-search').addEventListener('input', (e) => {
+      libraryQuery = e.target.value;
+      renderLibrary();
+    });
+
+    document.querySelectorAll('.lib-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentLibFilter = btn.dataset.libFilter;
+        document.querySelectorAll('.lib-tab').forEach((b) => {
+          const active = b.dataset.libFilter === currentLibFilter;
+          b.classList.toggle('bg-qau-navy', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('text-gray-700', !active);
+        });
+        renderLibrary();
+      });
+    });
+
+    // Contact Form Validation
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const email = document.getElementById('sender-email').value.trim();
+      const message = document.getElementById('inquiry-message').value.trim();
+      const errorEl = document.getElementById('form-error');
+
+      if (!name || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || message.length < 10) {
+        errorEl.textContent = 'Please provide your name, a valid email address, and a message of at least 10 characters.';
+        errorEl.classList.remove('hidden');
+        return;
+      }
+
+      errorEl.classList.add('hidden');
+      e.target.reset();
+      showToast('Inquiry recorded for the CEGS Secretariat.');
+    });
 
     // Initial Render
     document.getElementById('year').textContent = new Date().getFullYear();
