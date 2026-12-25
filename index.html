@@ -44,6 +44,18 @@
       filter: contrast(1.06) saturate(1.1) brightness(0.95);
       image-rendering: -webkit-optimize-contrast;
     }
+    .hero-photo {
+      animation: heroKenBurns 14s ease-in-out infinite alternate;
+      will-change: transform;
+      filter: contrast(1.06) saturate(1.1) brightness(0.95);
+      image-rendering: -webkit-optimize-contrast;
+    }
+    [data-slide="0"] .hero-photo {
+      filter: contrast(1.08) saturate(1.16) brightness(1.08);
+    }
+    [data-slide="1"] .hero-photo {
+      filter: contrast(1.04) saturate(1.06) brightness(0.96);
+    }
     .hero-vignette {
       box-shadow: inset 0 0 120px rgba(8, 15, 30, 0.68);
     }
@@ -161,6 +173,11 @@
     <section id="hero-section" class="relative bg-qau-navy text-white overflow-hidden" aria-label="Featured Highlights">
       <div id="hero-slides" class="relative h-[460px] sm:h-[520px] lg:h-[560px]">
         <!-- Slide 1 (Clean edge-fade contrast, no boxed card) -->
+        <div class="hero-slide absolute inset-0 opacity-100 z-10" data-slide="0">
+            <img ... class="hero-photo absolute inset-0 w-full h-full object-cover object-center" />
+            <div class="absolute inset-0 bg-gradient-to-r from-[#0b1528]/85 via-[#0b1528]/40 to-transparent"></div>
+            ...
+        </div>
         <div class="hero-slide absolute inset-0 opacity-100 z-10" data-slide="0">
           <img
             src="pic2.jpeg"
